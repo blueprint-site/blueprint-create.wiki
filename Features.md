@@ -28,6 +28,8 @@ Actualy we hard code the changelogs into the file :
 
 **changelogs.ts** => `src/configs/changelogs.ts` 
 
+***
+
 ### How to use it ? 
 
 You can use the page https://url.com/changelogs/editor to create a **changelogs** and add it into `changelogs.ts`
