@@ -22,7 +22,7 @@ Introduce in version 2.0.0 of blueprint the changelogs features have for goal to
 
 ***
 
-#### Data : 
+#### Data
 
 Actualy we hard code the changelogs into the file : 
 
