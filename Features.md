@@ -134,10 +134,6 @@ export default App;
  Ensure that the L**oggedUserProvider** wraps only the necessary parts of your application to avoid unnecessary re-renders.
 Error Handling: Implement proper error handling in your components to gracefully handle authentication failures.
 
-Asynchronous Operations: Be mindful of asynchronous operations when updating the context value. Use async/await to ensure that the state is updated correctly.
-
-Testing: Write unit tests to ensure that the context is working as expected and that the authentication functions are behaving correctly.
-
 # Changelogs
 
 ## Intro 
